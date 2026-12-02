@@ -30,7 +30,12 @@
   },
   {
    "source": "/reviews.html",
-   "destination": "/reviews/",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/reviews/",
+   "destination": "/",
    "permanent": true
   },
   {

@@ -6,8 +6,8 @@ Company details (phone, email, address, WhatsApp, review link, prices, form endp
 BEFORE GOING LIVE
 1. Confirm domain in SITE at top of build.py (currently https://roadwisetaxi.co.uk), then run python3 build.py.
 2. Fill assets/config.js: phone, email, address. Set "form" to a Formspree/Getform URL so booking requests are sent without an email app.
-3. Legal pages (privacy, cookies, terms) are drafts: complete the "To be confirmed" items and have them checked.
-4. Add real vehicle photos and genuine reviews when available. Nothing is invented.
+3. Legal pages (privacy, cookies, terms) are general wording: have them checked before relying on them, and update if your payment or cancellation rules change.
+4. Add real vehicle photos when available. Reviews page is removed for now: to bring it back, restore the P["/reviews/"] page, nav and footer entries in build.py (nothing invented).
 5. Search Console + Bing Webmaster: add verification tags (comments in <head>), submit sitemap.xml.
 6. Create a Google Business Profile with the SAME name, address and phone.
 7. Test schema at search.google.com/test/rich-results. Add phone, address and sameAs to schema once confirmed.

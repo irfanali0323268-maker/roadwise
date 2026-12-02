@@ -1,18 +1,17 @@
 (()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],R=window.RW||{};
-const PH='<span class="ph">To be confirmed</span>';
+const PH='<a href="/book-a-ride/">Use our booking form</a>';
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-$$("[data-tel]").forEach(e=>{if(R.phone){e.href="tel:"+R.phone;if(e.classList.contains("tel"))e.textContent=R.phone}else e.href="/contact/"});
+$$("[data-tel]").forEach(e=>{if(R.phone){e.href="tel:"+R.phone;}else e.href="/contact/"});
 $$("[data-phone]").forEach(e=>e.innerHTML=R.phone?`<a href="tel:${esc(R.phone)}">${esc(R.phone)}</a>`:PH);
 $$("[data-email]").forEach(e=>e.innerHTML=R.email?`<a href="mailto:${esc(R.email)}">${esc(R.email)}</a>`:PH);
-$$("[data-address]").forEach(e=>e.innerHTML=R.address?esc(R.address):PH);
+$$("[data-address]").forEach(e=>{if(R.address){e.innerHTML=esc(R.address);return}const p=e.previousElementSibling;if(p&&p.tagName=="SMALL"){p.textContent="Location";e.remove()}else if(p&&p.tagName=="B"){const n=e.nextSibling;if(n&&n.nodeName=="BR")n.remove();p.remove();e.remove()}else e.remove()});
 $$("[data-wa]").forEach(e=>e.innerHTML=R.whatsapp?`<p><a class="btn" href="https://wa.me/${esc(R.whatsapp)}" target="_blank" rel="noopener">WhatsApp us</a></p>`:"");
-$$("[data-review]").forEach(e=>e.innerHTML=R.reviewUrl?`<a class="btn p" href="${esc(R.reviewUrl)}" target="_blank" rel="noopener">Review us on Google</a>`:`Review link ${PH}`);
 $$("[data-year]").forEach(e=>e.textContent=new Date().getFullYear());
 const bg=$("#bg"),ln=$("#links");bg&&bg.addEventListener("click",()=>{const o=ln.classList.toggle("open");bg.setAttribute("aria-expanded",o)});
 addEventListener("scroll",()=>$("#hd").classList.toggle("solid",scrollY>10),{passive:true});
 const today=new Date().toISOString().slice(0,10);$$('input[type=date]').forEach(i=>i.min=today);
 const chk=f=>{let bad=0;$$("[required]",f).forEach(i=>{const e=i.parentElement.querySelector(".err"),x=!i.value.trim()||(i.type=="email"&&!/^\S+@\S+\.\S+$/.test(i.value));if(e)e.textContent=x?"Please complete this field correctly.":"";if(x)bad++});return!bad};
-const send=async(subject,body)=>{if(R.form){try{const r=await fetch(R.form,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({subject,message:body})});return r.ok?"sent":"fail"}catch(e){return"fail"}}
+const send=async(subject,body)=>{if(R.form){try{const r=await fetch(R.form,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({subject,_subject:subject,_captcha:"false",_template:"box",message:body})});if(r.ok)return"sent"}catch(e){}}
 if(R.email){location.href="mailto:"+R.email+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);return"mail"}return"none"};
 const msg=r=>r==="sent"?"Thank you. Your request has been sent and our team will confirm your quote shortly.":r==="mail"?"Opening your email app. Your request is not sent until you press Send there.":r==="fail"?"Sorry, we could not send this. Please call us instead.":"Thank you. Online sending is not connected yet, so please call or email us to confirm your booking.";
 /* booking */
