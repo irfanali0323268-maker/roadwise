@@ -175,7 +175,7 @@ P["/faqs/"]=("FAQs | Gloucester Taxi & Airport Transfers | Road Wise Taxi","Answ
 phead("Frequently asked questions","Quick answers about booking with Road Wise Taxi.","FAQs")+sec(faqs(),"")+cta("Still have a question?","Contact our team and we will be happy to help."),"faq")
 P["/contact/"]=("Contact Road Wise Taxi | Gloucester Taxi Bookings","Contact Road Wise Taxi in Gloucester to book a journey, request a quote or ask about airport transfers, weddings and business accounts.",
 phead("Contact Road Wise Taxi","Call, message or send an enquiry. We will confirm your quote and booking.","Contact")
-+sec(f'''<div class="split"><div class="note"><h2>Road Wise Taxi</h2><p><b>Phone:</b> <span data-phone></span><br><b>Email:</b> <span data-email></span><br><b>Address:</b> <span data-address></span><br><b>Base:</b> Gloucester, Gloucestershire, UK</p><div data-wa></div><p><a class="btn p" href="/book-a-ride/">Request a quote online</a></p></div>
++sec(f'''<div class="split"><div class="note"><h2>Road Wise Taxi</h2><p><b>Phone:</b> <span data-phone></span><br><b>Email:</b> <span data-email></span><br><b>Address:</b> <span data-address></span><br><b>Base:</b> Gloucester, Gloucestershire, UK</p><p><a class="btn" href="https://wa.me/447562747500?text=Hi%20Road%20Wise%20Taxi%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp us</a></p><p><a class="btn p" href="/book-a-ride/">Request a quote online</a></p></div>
 <form class="bk" id="cf" novalidate><h2>Send an enquiry</h2><label for="cn">Full name</label><input id="cn" name="n" required autocomplete="name"><div class="err"></div><label for="ce">Email</label><input id="ce" name="e" type="email" required autocomplete="email"><div class="err"></div><label for="cm">Message</label><textarea id="cm" name="m" rows="4" required></textarea><div class="err"></div><p class="fine">See our <a href="/privacy-policy/">privacy policy</a> to learn how we use your details.</p><button class="btn p" type="submit">Send enquiry</button><p id="cs" role="status" class="fine"></p></form></div>''',""),"bc")
 DRAFT=''
 P["/privacy-policy/"]=("Privacy Policy | Road Wise Taxi Gloucester","How Road Wise Taxi collects, uses and protects your personal data when you book a taxi, and how to exercise your data protection rights.",
@@ -242,7 +242,7 @@ def doc(u,t,d,body,kind):
 <div><h3>Areas we cover</h3><ul class="ft-areas"><li>Gloucester</li><li>Cheltenham</li><li>Stroud</li><li>Tewkesbury</li><li>Cirencester</li><li>Forest of Dean</li></ul><a class="ft-more" href="/where-we-go/">See every area</a></div>
 <div><h3>Contact</h3><ul class="ft-ct">
 <li><span class="ft-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></span><span><small>Phone</small><span data-phone></span></span></li>
-<li data-ft-wa hidden><span class="ft-i wa-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/></svg></span><span><small>WhatsApp</small><a data-ft-wa-link href="/contact/">Message us</a></span></li>
+<li data-ft-wa><span class="ft-i wa-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/></svg></span><span><small>WhatsApp</small><a data-ft-wa-link href="https://wa.me/447562747500" target="_blank" rel="noopener">Message us on WhatsApp</a></span></li>
 <li><span class="ft-i" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><span data-email></span></span></li>
 <li><span class="ft-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Address</small><span data-address></span><span class="ft-city">Gloucester, Gloucestershire</span></span></li>
 </ul></div>
@@ -250,7 +250,7 @@ def doc(u,t,d,body,kind):
 <div class="fbot"><p class="fcopy">© <span data-year>2026</span> Road Wise Taxi. All rights reserved.</p><nav class="flegal" aria-label="Legal"><a href="/privacy-policy/">Privacy</a><a href="/cookie-policy/">Cookies</a><a href="/terms-and-conditions/">Terms</a><a href="/sitemap/">Sitemap</a></nav><button type="button" class="ft-up" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button></div>
 </div></footer>
 <div class="fab"><a class="btn o" data-tel href="/contact/">Call</a><a class="btn p" href="/book-a-ride/">Book now</a></div>
-<script src="/assets/config.js"></script><script src="/assets/main.js?v=14" defer></script></body></html>'''
+<script src="/assets/config.js?v=2"></script><script src="/assets/main.js?v=15" defer></script></body></html>'''
 def put(path,txt):
     d=os.path.dirname(path)
     if d:os.makedirs(d,exist_ok=True)
@@ -272,7 +272,7 @@ OLD={"/book.html":"/book-a-ride/","/services.html":"/services/","/fleet.html":"/
 red=[{"source":s,"destination":d,"permanent":True} for s,d in OLD.items()]
 sec_=[("X-Content-Type-Options","nosniff"),("Referrer-Policy","strict-origin-when-cross-origin"),("X-Frame-Options","SAMEORIGIN"),("Permissions-Policy","camera=(), microphone=(), geolocation=(), interest-cohort=()"),("Strict-Transport-Security","max-age=31536000; includeSubDomains; preload"),("Cross-Origin-Opener-Policy","same-origin-allow-popups")]
 H=lambda s,*kv:{"source":s,"headers":[{"key":k,"value":v} for k,v in kv]}
-put("vercel.json",json.dumps({"$schema":"https://openapi.vercel.sh/vercel.json","cleanUrls":True,"trailingSlash":True,"redirects":red,"headers":[H("/(.*)",*sec_),H("/assets/(.*)",("Cache-Control","public, max-age=31536000, immutable")),H("/sitemap.xml",("Content-Type","application/xml; charset=utf-8"),("Cache-Control","public, max-age=3600")),H("/sitemap.xsl",("Content-Type","application/xslt+xml; charset=utf-8")),H("/robots.txt",("Cache-Control","public, max-age=3600")),H("/llms.txt",("Content-Type","text/plain; charset=utf-8")),H("/site.webmanifest",("Content-Type","application/manifest+json; charset=utf-8"))]},indent=1))
+put("vercel.json",json.dumps({"$schema":"https://openapi.vercel.sh/vercel.json","cleanUrls":True,"trailingSlash":True,"redirects":red,"headers":[H("/(.*)",*sec_),H("/assets/(.*)",("Cache-Control","public, max-age=31536000, immutable")),H("/assets/config.js",("Cache-Control","no-cache")),H("/sitemap.xml",("Content-Type","application/xml; charset=utf-8"),("Cache-Control","public, max-age=3600")),H("/sitemap.xsl",("Content-Type","application/xslt+xml; charset=utf-8")),H("/robots.txt",("Cache-Control","public, max-age=3600")),H("/llms.txt",("Content-Type","text/plain; charset=utf-8")),H("/site.webmanifest",("Content-Type","application/manifest+json; charset=utf-8"))]},indent=1))
 put("_headers","/*\n"+"".join(f"  {k}: {v}\n" for k,v in sec_)+"/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n")
 put("_redirects","".join(f"{s} {d} 301\n" for s,d in OLD.items()))
 put(".vercelignore","build.py\nREADME.txt\n_headers\n_redirects\n__pycache__\n*.zip\n.DS_Store\n")

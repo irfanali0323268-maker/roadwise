@@ -1,4 +1,4 @@
-(()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],R=window.RW||{};
+(()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],R=window.RW||{};R.whatsapp=R.whatsapp||"447562747500";
 const PH='<a href="/book-a-ride/">Use our booking form</a>';
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 $$("[data-tel]").forEach(e=>{if(R.phone){e.href="tel:"+R.phone;}else e.href="/contact/"});
@@ -105,7 +105,7 @@ pick(cur(),false);addEventListener("resize",function(){place(cur())});document.f
 if(sw)sw.addEventListener("click",function(){var v=a.value;a.value=b.value;b.value=v;sw.classList.toggle("on");row.classList.remove("swp");void row.offsetWidth;row.classList.add("swp")})})}catch(e){}
 
 /* v13 footer: WhatsApp row, map link for the address, back-to-top */
-try{var RW=window.RW||{};
+try{var RW=window.RW||{};RW.whatsapp=RW.whatsapp||"447562747500";
 if(RW.whatsapp){document.querySelectorAll("[data-ft-wa]").forEach(function(li){li.hidden=false;var a=li.querySelector("[data-ft-wa-link]");a.href="https://wa.me/"+encodeURIComponent(RW.whatsapp);a.target="_blank";a.rel="noopener";a.textContent="Message us on WhatsApp"})}
 if(RW.address){document.querySelectorAll(".ft [data-address]").forEach(function(s){var a=document.createElement("a");a.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(RW.address+", Gloucester");a.target="_blank";a.rel="noopener";a.textContent=RW.address;s.textContent="";s.appendChild(a)})}
 document.querySelectorAll(".ft-up").forEach(function(b){b.addEventListener("click",function(){var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;scrollTo({top:0,behavior:rm?"auto":"smooth"});var m=document.getElementById("main");if(m){m.setAttribute("tabindex","-1");m.focus({preventScroll:true})}})})}catch(e){}
