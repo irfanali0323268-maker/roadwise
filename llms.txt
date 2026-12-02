@@ -1,0 +1,23 @@
+# Road Wise Taxi
+> Gloucester taxi service offering pre-booked local and long-distance journeys, airport transfers (Bristol, Birmingham, Heathrow, Gatwick, Luton, Stansted, Manchester, Cardiff), wedding and event transport, hotel and train station transfers. Card and contactless payment. Child seats on request, subject to availability.
+
+Base: Gloucester, Gloucestershire, UK. Contact details: see https://roadwisetaxi.co.uk/contact/
+
+## Pages
+- [Home](https://roadwisetaxi.co.uk/): Pre-booked taxis in Gloucester: local journeys, airport transfers, long-distance travel, weddings and station transfers. Card accepted. Get a quote.
+- [Book a ride](https://roadwisetaxi.co.uk/book-a-ride/): Book a pre-booked taxi in Gloucester. Choose airport, local, long-distance, wedding, hotel or station journeys and request your quote online.
+- [Services](https://roadwisetaxi.co.uk/services/): Explore Road Wise Taxi services in Gloucester: airport transfers, local journeys, long-distance travel, weddings, hotel and train station transfers.
+- [Airport transfers](https://roadwisetaxi.co.uk/airport-transfers/): Pre-booked airport taxis from Gloucester to Bristol, Birmingham, Heathrow, Gatwick, Luton, Stansted, Manchester and Cardiff. Get a quote.
+- [Wedding and event transport](https://roadwisetaxi.co.uk/wedding-event-transport/): Pre-arranged wedding and event transport in Gloucester and Gloucestershire: guest pickups, return journeys and multi-vehicle coordination.
+- [Hotel transfers](https://roadwisetaxi.co.uk/hotel-transfers/): Pre-booked hotel transfers in Gloucester: hotel to airport, station, venue and local journeys, with return bookings and early or late pickups.
+- [Train station transfers](https://roadwisetaxi.co.uk/train-station-transfers/): Pre-booked taxi transfers to and from Gloucester Railway Station, Cheltenham Spa, Stroud, Stonehouse, Cam and Dursley. Return trips available.
+- [Where we go](https://roadwisetaxi.co.uk/where-we-go/): See the Gloucester areas and nearby towns Road Wise Taxi covers, from Quedgeley to Cheltenham and the Forest of Dean. Ask about other locations.
+- [Our fleet](https://roadwisetaxi.co.uk/our-fleet/): Choose a standard saloon, MPV or large MPV from Road Wise Taxi in Gloucester. Vehicle options for individuals, families and groups.
+- [Reviews](https://roadwisetaxi.co.uk/reviews/): Read genuine customer feedback for Road Wise Taxi in Gloucester. We only publish real, authorised reviews.
+- [About us](https://roadwisetaxi.co.uk/about-us/): Road Wise Taxi is a Gloucester taxi service offering pre-booked local and long-distance journeys, airport transfers and event transport.
+- [FAQs](https://roadwisetaxi.co.uk/faqs/): Answers about booking a Gloucester taxi: advance bookings, airport fares, child seats, card payments, delays, cancellations and business accounts.
+- [Contact](https://roadwisetaxi.co.uk/contact/): Contact Road Wise Taxi in Gloucester to book a journey, request a quote or ask about airport transfers, weddings and business accounts.
+- [Privacy policy](https://roadwisetaxi.co.uk/privacy-policy/): How Road Wise Taxi collects, uses and protects your personal data when you book a taxi, and how to exercise your data protection rights.
+- [Cookie policy](https://roadwisetaxi.co.uk/cookie-policy/): The cookies and tracking technologies used on the Road Wise Taxi website, and how to control them.
+- [Terms and conditions](https://roadwisetaxi.co.uk/terms-and-conditions/): Road Wise Taxi terms: booking confirmation, payment, waiting time, cancellations, luggage, child seats, accessibility and complaints.
+- [Sitemap](https://roadwisetaxi.co.uk/sitemap/): Every page on the Road Wise Taxi website in one place.

@@ -1,0 +1,31 @@
+{
+ "name": "Road Wise Taxi",
+ "short_name": "Road Wise",
+ "description": "Pre-booked taxis, airport transfers and long-distance journeys from Gloucester.",
+ "start_url": "/",
+ "scope": "/",
+ "display": "browser",
+ "lang": "en-GB",
+ "background_color": "#F5F7FB",
+ "theme_color": "#0A1F44",
+ "icons": [
+  {
+   "src": "/assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/assets/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
