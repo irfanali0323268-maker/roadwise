@@ -1,0 +1,4 @@
+Contact: https://roadwisetaxi.co.uk/contact/
+Expires: 2027-11-30T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://roadwisetaxi.co.uk/.well-known/security.txt
